@@ -1,0 +1,25 @@
+.main_header{
+    z-index: 4;
+box-shadow: -1px 17px 27px 0px rgba(119,11,11,0.75);
+-webkit-box-shadow: -1px 17px 27px 0px rgba(119,11,11,0.75);
+-moz-box-shadow: -1px 17px 27px 0px rgba(119,11,11,0.75);
+
+    position: sticky;
+    top: 0;
+    background: #301515;
+background: linear-gradient(120deg, #0d0d0d, #ff4500, #ff0000, #660000);
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    p{
+            font-family: "Creepster", system-ui;
+    font-weight: 400;
+    font-style: normal;
+            text-decoration: none;
+            color: #fff;
+            font-size: 20px;
+            
+        }
+}
